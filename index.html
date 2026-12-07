@@ -182,14 +182,14 @@ body{
 }
 
 .btn-outline {
-  background-color: rgba(255, 255, 255, 0.08);
+  background-color: rgba(14, 243, 63, 0.651);
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.4);
   backdrop-filter: blur(5px);
 }
 
 .btn-outline:hover {
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(14, 219, 59, 0.568);
 }
 
 /* Mobile & Tablet responsiveness */
@@ -4118,6 +4118,182 @@ html {
     color: #ffd166;
   }
 
+
+  /*mcq points */
+  .ha-mcq-section {
+    background: linear-gradient(180deg, #090b10 0%, #12151e 100%);
+    padding: 42px 16px;
+    font-family: 'Noto Sans Sinhala', 'Poppins', sans-serif;
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255, 183, 3, 0.2);
+  }
+
+  .ha-mcq-container {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .ha-mcq-header {
+    text-align: center;
+    margin-bottom: 26px;
+  }
+
+  .ha-mcq-badge {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #ffb703;
+    background: rgba(255, 183, 3, 0.12);
+    border: 1px solid rgba(255, 183, 3, 0.35);
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+  }
+
+  .ha-mcq-title {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    background: linear-gradient(90deg, #ffd166 0%, #ff9f1c 55%, #ff6b00 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 10px rgba(255, 107, 0, 0.25));
+  }
+
+  .ha-mcq-sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: #cbd5e1;
+  }
+
+  /* Responsive 2-Column Grid (1 column on mobile, 2 on desktop) */
+  .ha-mcq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .ha-mcq-card {
+    background: linear-gradient(145deg, #161b26 0%, #0f131a 100%);
+    border: 1px solid rgba(255, 159, 28, 0.35);
+    border-radius: 16px;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+  }
+
+  .ha-mcq-card:hover {
+    transform: translateY(-3px);
+    border-color: #ffd166;
+  }
+
+  .ha-mcq-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  .ha-mcq-num {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #090b10;
+    background: linear-gradient(135deg, #ffd166, #ff9f1c);
+    padding: 2px 10px;
+    border-radius: 8px;
+  }
+
+  .ha-mcq-mode {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: #ff9f1c;
+    background: rgba(255, 159, 28, 0.12);
+    border: 1px solid rgba(255, 159, 28, 0.3);
+    padding: 3px 10px;
+    border-radius: 12px;
+  }
+
+  .ha-online-tag {
+    color: #ffd166;
+    background: rgba(255, 209, 102, 0.12);
+    border-color: rgba(255, 209, 102, 0.3);
+  }
+
+  .ha-mcq-venue {
+    margin: 0 0 14px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffd166;
+    line-height: 1.4;
+  }
+
+  .ha-mcq-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-top: 1px dashed rgba(255, 255, 255, 0.12);
+    padding-top: 12px;
+  }
+
+  .ha-mcq-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #f8fafc;
+    font-weight: 500;
+  }
+
+  .ha-mcq-icon {
+    font-size: 15px;
+  }
+
+  /* Telegram CTA Box */
+  .ha-tg-box {
+    background: rgba(255, 159, 28, 0.08);
+    border: 1px solid rgba(255, 183, 3, 0.35);
+    border-radius: 16px;
+    padding: 20px 18px;
+    text-align: center;
+  }
+
+  .ha-tg-text {
+    margin: 0 0 14px;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #ffedd5;
+    line-height: 1.5;
+  }
+
+  .ha-tg-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(90deg, #ff9f1c 0%, #ff6b00 100%);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 700;
+    padding: 12px 24px;
+    border-radius: 50px;
+    box-shadow: 0 6px 18px rgba(255, 107, 0, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .ha-tg-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 24px rgba(255, 107, 0, 0.5);
+  }
+
+
   </style>
 </head>
 <body>
@@ -4139,21 +4315,21 @@ html {
     <div class="hero-content">
       
       <div class="brand">
-        <img src="tt1.jpg" alt="Logo" class="logo" data-aos="fade-up" data-aos-duration="1300">
-        <span class="brand-name" data-aos="fade-up" data-aos-duration="1300">PHYSIC With නාගොල්ලාගම</span>
+        <img src="t1.jpg" alt="Logo" class="logo" data-aos="fade-up" data-aos-duration="1300">
+        <span class="brand-name" data-aos="fade-up" data-aos-duration="1300">PHYSICS With Dr නාගොල්ලාගම</span>
       </div>
 
       <h1 class="main-title" data-aos="fade-up" data-aos-duration="1500" style="font-size: 25px;">
-        <span class="orange-text" > PHYSIC </span>CLASS
+        <span class="orange-text" > PHYSICS </span>CLASS
       </h1>
 
       <p class="description" data-aos="fade-up" data-aos-duration="1800" style="font-size: 15px;">
-       සාස්තර වෙනුවට ශ්‍රාස්ත්‍රය කියාදෙන අශ්වබල නහුතයේ PHYSIC ඇන්ජිම
+       සාස්තර වෙනුවට ශ්‍රාස්ත්‍රය කියාදෙන අශ්වබල නහුතයේ PHYSICS ඇන්ජිම
       </p>
 
       <div class="btn-group">
         <a href="#register-form" class="btn btn-primary" data-aos="fade-up" data-aos-duration="2100">Online Class එකට එකතු වෙන්න</a>
-       <a href="#contact" class="btn btn-outline" data-aos="fade-up" data-aos-duration="2300">Whats app හරහා සම්බන්ද වන්න</a> 
+       <a href="#contact" class="btn btn-outline" data-aos="fade-up" data-aos-duration="2300">Whatsapp හරහා සම්බන්ද වන්න</a> 
       </div>
 
     </div>
@@ -4189,9 +4365,9 @@ html {
       <!-- Right Column: Details & Qualifications -->
       <div class="ats-content-box scroll-anim fade-up">
         <span class="ats-badge scroll-anim fade-up">About Us</span>
-        <h2 class="scroll-anim fade-up" style="font-size: 15px;"> PHYSIC With නාගොල්ලාගම</h2>
+        <h2 class="scroll-anim fade-up" style="font-size: 15px;"> PHYSICS With Dr නාගොල්ලාගම</h2>
        
-        <p class="ats-brand scroll-anim fade-up">සංකීරණ Physic සරලව</p>
+        <p class="ats-brand scroll-anim fade-up">සංකීරණ PhysicS සරලව</p>
 
         <p class="ats-bio scroll-anim fade-up">
           අ.පො.ස උසස් පෙළ පළමු වරම 3A's ලබාගෙන ස්වකැමැත්තෙන්ම පේරාදෙණිය විශ්ව විද්‍යාලයේ Engineering පීඨයට ඇතුලත් වී
@@ -4220,7 +4396,7 @@ html {
             <span class="ats-icon"></span>
             <div>
               <h4>  Class Locations</h4>
-              <p> Y.M.B.A - කුරුණෑගල |<br> ද ෆස්ට් - මහනුවර | <br> ලංකාවටම Online </p>
+              <p> Y.M.B.A - කුරුණෑගල |<br> ද ෆස්ට් - මහනුවර | <br>Online - ලංකාවටම  </p>
             </div>
           </div>
         </div>
@@ -4304,7 +4480,7 @@ html {
     <!-- Section Header -->
     <div class="ha-yt-header scroll-anim fade-up">
       
-      <h2 class="ha-yt-title">අපේ භෞතික විද්‍යාව පන්තියේ <span>උගන්වන ආකාරය</span></h2> <br>
+      <h2 class="ha-yt-title">අපේ භෞතික විද්‍යා පන්තියෙන් ලංකාවටම මුලින්ම ලබාදෙන <span> <br>2027 විභාග අනුමාන</span></h2> <br>
       
     </div>
 
@@ -4404,11 +4580,11 @@ html {
           <ul class="ha-schedule-list">
             <li>
               <div class="ha-type">Theory Class</div>
-              <div class="ha-datetime">සෑම ඉරිදාම| පෙ.ව. 7.30 - 2.30</div>
+              <div class="ha-datetime">සෑම ඉරිදාම| පෙ.ව. 8.00 - 12.00</div>
             </li>
             <li>
               <div class="ha-type">Revision Class</div>
-              <div class="ha-datetime">සෑම බදාදාම| ප.ව. 2.00 - 4.00</div>
+              <div class="ha-datetime">සෑම බදාදාම| පෙ.ව. 7.30 - 2.30</div>
             </li>
             <li>
               <div class="ha-type">Paper Class</div>
@@ -4431,7 +4607,7 @@ html {
             </li>
             <li>
               <div class="ha-type">Paper Class</div>
-              <div class="ha-datetime">සෑම බ්‍රහස්පතින්දාම| ප.ව. 4..00 - 6.00</div>
+              <div class="ha-datetime">සෑම බ්‍රහස්පතින්දාම| ප.ව. 2.30 - 5.30</div>
             </li>
           </ul>
         </div>
@@ -4480,7 +4656,7 @@ html {
               <div class="ha-datetime">සෑම සෙනසුරාදාම| ප.ව. 1.00 - 5.00</div>
             </li>
             <li>
-              <div class="ha-type">2 අදියර</div>
+              <div class="ha-type">Paper Class</div>
               <div class="ha-datetime">සෑම සිකුරාදාම| ප.ව. 2.30 - 5.00</div>
             </li>
           </ul>
@@ -4528,11 +4704,11 @@ html {
           <ul class="ha-schedule-list">
             <li>
               <div class="ha-type">Theory Class </div>
-              <div class="ha-datetime">සෑම ඉරිදාම| ප.ව. 6.00 - 8.00</div>
+              <div class="ha-datetime">සෑම ඉරිදාම| ප.ව. 1.00 - 5.00</div>
             </li>
              <li>
               <div class="ha-type">Paper Class </div>
-              <div class="ha-datetime">සෑම බ්‍රහස්පතින්දාම| ප.ව. 1.00 - 5.00</div>
+              <div class="ha-datetime">සෑම බ්‍රහස්පතින්දාම| ප.ව. 2.30 - 5.30</div>
             </li> 
             <!-- <li>
               <div class="ha-type">3 අදියර</div>
@@ -4546,6 +4722,75 @@ html {
 
   </div>
 </section>
+
+<section class="ha-mcq-section" id="mcqPoints2027">
+  <div class="ha-mcq-container">
+    
+    <!-- Header Area -->
+    <div class="ha-mcq-header">
+   
+      <h2 class="ha-mcq-title">2027 MCQ Points</h2>
+      <p class="ha-mcq-sub">භෞතිකව සහ Online ඔස්සේ සම්බන්ධ විය හැක</p>
+    </div>
+
+    <!-- Seminar Cards Grid -->
+    <div class="ha-mcq-grid">
+      
+      <!-- Card 1: Physical (Kurunegala) -->
+      <div class="ha-mcq-card">
+        <div class="ha-mcq-card-top">
+          <span class="ha-mcq-num">01</span>
+          <span class="ha-mcq-mode"> PHYSICAL</span>
+        </div>
+        <h3 class="ha-mcq-venue">Y.M.B.A - කුරුණෑගල</h3>
+        <div class="ha-mcq-details">
+          <div class="ha-mcq-row">
+            <span class="ha-mcq-icon">📅</span>
+            <span>ජනවාරි 10 ඉරිදා</span>
+          </div>
+          <div class="ha-mcq-row">
+            <span class="ha-mcq-icon">⏰</span>
+            <span>සවස 6.00 - 9.00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Online (Islandwide) -->
+      <div class="ha-mcq-card">
+        <div class="ha-mcq-card-top">
+          <span class="ha-mcq-num">02</span>
+          <span class="ha-mcq-mode ha-online-tag"> ONLINE</span>
+        </div>
+        <h3 class="ha-mcq-venue">Online - දිවයිනටම</h3>
+        <div class="ha-mcq-details">
+          <div class="ha-mcq-row">
+            <span class="ha-mcq-icon">📅</span>
+            <span>ජනවාරි 10 ඉරිදා</span>
+          </div>
+          <div class="ha-mcq-row">
+            <span class="ha-mcq-icon">⏰</span>
+            <span>සවස 6.00 - 9.00</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Telegram Join Box -->
+    <div class="ha-tg-box">
+      <p class="ha-tg-text">වැඩි විස්තර සදහා මෙම ටෙලිග්‍රෑම් Group එකට සම්බන්ද වෙන්න.</p>
+      <a href="https://t.me/DRNagollagamaPhysics2027" target="_blank" rel="noopener noreferrer" class="ha-tg-btn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+          <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+        </svg>
+        <span>Telegram Group එකට එක්වන්න</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
 
 <!-- Font Awesome Icons (ඔබේ පිටුවේ දැනටමත් තිබේ නම් මෙම පේළිය ඉවත් කරන්න) -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -4834,6 +5079,7 @@ html {
           <option value="" disabled selected>ශ්‍රේණිය තෝරන්න</option>
           <option value="2027 A/L">2027 A/L</option>
           <option value="2028 A/L">2028 A/L</option>
+          <option value="2029 A/L">2029 A/L</option>
          
         
         </select>
@@ -4876,7 +5122,7 @@ html {
     <!-- Teacher Bio / Details Side -->
     <div class="teacher-details scroll-anim fade-up" data-delay="200">
       <span class="sub-tag">ගුරු පියාණන්</span>
-      <h2 class="teacher-name">PHYSIC With නාගොල්ලාගම</h2>
+      <h2 class="teacher-name">PHYSICS With Dr නාගොල්ලාගම</h2>
       <p class="teacher-bio">
         සාම්ප්‍රදායික කටපාඩම් ක්‍රමවේදයෙන් බැහැරව, විෂය කරුණු ගැඹුරින් අවබෝධ කරවමින් විභාග ප්‍රශ්න පත්‍රවලට විශ්වාසයෙන් මුහුණ දීමට සිසුන් පුහුණු කිරීම ඔහුගේ ඉගැන්වීමේ විශේෂත්වයයි..
       </p>
@@ -4923,8 +5169,8 @@ html {
     
     <!-- Footer Info -->
     <div class="footer-info scroll-anim fade-up">
-      <h3>හදවතට දැනෙන Physic පන්තිය</h3>
-      <p>Nagollagama Sir | A/L Physic</p>
+      <h3>හදවතට දැනෙන Physics පන්තිය</h3>
+      <p>Nagollagama Sir | A/L Physics</p>
     </div>
     
     <!-- Social Media Icons -->
@@ -5072,7 +5318,7 @@ function haSendToWhatsApp(event) {
     const phoneNumber = '94714088305';
 
     const message = 
-`*Physic with නාගොල්ලාගම සර්ගෙ පන්තියට ලියපදිංචි වීමට අවශ්‍යයි*
+`*Physic with Dr නාගොල්ලාගම සර්ගෙ පන්තියට ලියපදිංචි වීමට අවශ්‍යයි*
 
 👤 *නම:* ${name}
 🎓 * ශ්‍රේණිය:* ${year}
